@@ -31,10 +31,17 @@ _Eventually, when more target screens are added the conversion will be maybe bet
 
 Back to the sprites: Once the sprites have been loaded, you can move them around with the cursor keys in order to place them perfectly on the grid.
 
+By the way, when crating the sprites, if the target system allows for it, the tool will try to find the colors to "OR", meaning that using this well known technique in the MSX you will have the possibility to have 3 colors per line in your sprites.
 
+Once you're satisfied with the result, you can export your sprites to ASM format, this will create a file with 3 main labels:
 
+`SPRITE_DATA`
+`SPRITE_COLORS`
+`PALETTE`
 
+The 'SPRITE_DATA' will hold the sprite information in "db binary" format, with a line per sprite line (taking into account the particular way the msx has to store 16px wide sprites). It will also create a small comment for each sprite with a number so you can easily find them back if needed.
 
+The 'SPRITE_COLORS' data will have the colors assigned to each line of the sprite, and will of course take care of putting the correct value when the color needs to be "ored". Remember, a 3 color sprite in practice means two sprites overlapped, and the "oring" will happen at overlapping '1' bits. For more information on this "or" technique please refer to: [MSX Org's OR Color page](https://www.msx.org/wiki/The_OR_Color)
 
 
 
