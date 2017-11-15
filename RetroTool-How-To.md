@@ -122,6 +122,8 @@ Once you have loaded a screen, you will be able to export it to a MSX screen for
 
 `60 GOTO 60`
 
+_Important: You should first create tiles before exporting, this will be solved later _
+
 ## Target System Menu
 
 This menu will allow you to select the target system, for the moment it is just there but it does not do anything yet!
