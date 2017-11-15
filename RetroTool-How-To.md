@@ -122,7 +122,7 @@ Once you have loaded a screen, you will be able to export it to a MSX screen for
 
 `60 GOTO 60`
 
-_Important: You should first create tiles before exporting, this will be solved later _
+_Important: You should first create tiles before exporting, this will be solved later._
 
 ## Target System Menu
 
