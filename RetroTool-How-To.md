@@ -12,7 +12,7 @@ Go to the RetroTool and simply open the image you would like to use vie the File
 
 This will insert your image into the main screen of the tool:
 
-__INSERTIMAGE __
+__INSERTIMAGE__
 
 You can zoom in and zoom out of the image via the slider you see on the bottom of the tool's main screen.
 
@@ -43,7 +43,37 @@ The 'SPRITE_DATA' will hold the sprite information in "db binary" format, with a
 
 The 'SPRITE_COLORS' data will have the colors assigned to each line of the sprite, and will of course take care of putting the correct value when the color needs to be "ored". Remember, a 3 color sprite in practice means two sprites overlapped, and the "oring" will happen at overlapping '1' bits. For more information on this "or" technique please refer to: [MSX Org's OR Color page](https://www.msx.org/wiki/The_OR_Color)
 
-
+For the moment the system selection is not yet completely implemented, so basically the output is based on an MSX2 (w/bit oring), a proper selection of target systems will be finished as soon as possible.
 
 ## Creating Tiles
+
+Second big functionality of the tool is the ability to create tiles from an image, this is specially useful if you want to create your image in any editor, and then let the tool "extract" the tiles out of this image.
+
+First load the image as previously mentioned, and select the color that will be your "0" color.
+
+Then select the Tools/Tile Viewer - Editor option and the tool will start creating the tiles.
+
+For the moment you can change the desired tile size in the parameters 
+
+`tilexsize = 8 # default sprite width`
+`tileysize = 8 #default sprite height`
+
+of the config.py file. It is not yet possible to change this if you run the executable file, but it will come.
+
+once the tool has finished, two new windows will open: one with the tiles, and another one with the palette.
+
+The tile screen will show you the tiles extracted from the image. The tool will scan tilexsize x tileysize pixels in the screen, create a new tile if the pattern does not exist or just skip it if the pattern already exists.
+
+At the same time, it will create a "Tile Map", referencing all the tiles created to be able to "re construct" the original screen based on this map.
+
+Once you're happy with the resulting tiles you can do several things:
+
+### Export to [Tiled](http://www.mapeditor.org/)
+
+This will create two files to be used by tiled:
+
+- The .png file containing the tiles
+- the .tmx file containing the information of the tiles and the tilemap mentioned before
+
+Opening these in Tiled will allow you to manipulate the map in an easy way.
 
