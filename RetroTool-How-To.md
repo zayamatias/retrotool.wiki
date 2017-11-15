@@ -122,6 +122,10 @@ Once you have loaded a screen, you will be able to export it to a MSX screen for
 
 `60 GOTO 60`
 
+## Target System Menu
+
+This menu will allow you to select the target system, for the moment it is just there but it does not do anything yet!
+
 ## WORK IN PROGRESS
 
 The Retrotool is constantly being updated with bug-fixes and new features, so do not be surprised if something doesn't work anymore, disappears or suddenly reappears. DO not hesitate to report any issues you find here.
