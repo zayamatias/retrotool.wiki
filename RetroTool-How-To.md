@@ -12,15 +12,11 @@ Go to the RetroTool and simply open the image you would like to use vie the File
 
 This will insert your image into the main screen of the tool:
 
-__INSERTIMAGE__
-
 You can zoom in and zoom out of the image via the slider you see on the bottom of the tool's main screen.
 
 Once you're satisfied with the loaded image, you must select the "transparent color", this means the color of the image that will be treated as "transparent" or as a "0 bit" when creating the sprites. As such, it is preferable to use a color that is not in the final palette to be this "transparent" color.
 
 Once you have selected your transparent color, select the "Tools/Sprite Viewer-Editor" menu/option, this will create two new windows:
-
-__INSERTIMAGE__
 
 One screen is the result of converting the image into sprites, the second screen is the palette resulting from the image.
 
