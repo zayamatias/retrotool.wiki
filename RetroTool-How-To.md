@@ -66,6 +66,8 @@ The tile screen will show you the tiles extracted from the image. The tool will 
 
 At the same time, it will create a "Tile Map", referencing all the tiles created to be able to "re construct" the original screen based on this map.
 
+As with the sprites, when creating the tiles the tool will try to match the original palette and if not replace the unused colors _and_ add any additional colors found in the image.
+
 Once you're happy with the resulting tiles you can do several things:
 
 ### Export to [Tiled](http://www.mapeditor.org/)
@@ -77,3 +79,21 @@ This will create two files to be used by tiled:
 
 Opening these in Tiled will allow you to manipulate the map in an easy way.
 
+### Export to ASM
+
+As for the sprites, this will output an .asm file, with the following labels:
+
+`TILE_DATA, TILE_COLORS, TILE_MAP`
+
+In a similar way as the sprites, the labels will contain (depending on the target system), the tiles bits themselves, the color for each tile, and the tile map referencing the proper tiles to create the final image.
+
+## Exporting to MSX file format
+
+Once you have loaded a screen, you will be able to export it to a MSX screen format, for the moment only .SC5 (screen 5) is supported. Simply select the File/Export to MSX option and enter an output filename, this will save the file, and if you run the tool from the command line, you will see a small BASIC program that will let you test the screen directly on a MSX (or emulator):
+
+`10 SCREEN 5:COLOR 15,0,0`
+`20 DATA 0,0,0,1,4,1,5,5,5,7,3,3,2,2,7,6,6,1,5,1,1,2,6,7`
+`30 DATA 1,1,7,7,4,3,6,6,2,6,6,4,1,5,2,5,3,5,6,6,6,7,7,7`
+`40 FOR C=0 TO 15:READ R,G,B:COLOR=(C,R,G,B):NEXT`
+`50 BLOAD "SCREEN.SC5",S`
+`60 GOTO 60`
