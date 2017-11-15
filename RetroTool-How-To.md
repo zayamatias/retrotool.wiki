@@ -41,6 +41,28 @@ The 'SPRITE_COLORS' data will have the colors assigned to each line of the sprit
 
 For the moment the system selection is not yet completely implemented, so basically the output is based on an MSX2 (w/bit oring), a proper selection of target systems will be finished as soon as possible.
 
+### Animating sprites
+
+You can have a small preview on how the sprites will look animated by selecting the "Tools/Animate Sprites" option, this will create a new window where you can flip through the sprites by pressing the right and left cursor keys.
+
+For the moment this functionality will show the sprite range based on the 
+
+`animCols = 3 # Number of columns for the sprite animation`
+
+`animRows = 4 # Number of rows for the sprite animation`
+
+`animArray = [14,15,16]  # "character" list to show in animation`
+
+parameters in the config.py file. Soon preferences to cater with all these will be available.
+
+### Draw sprites
+
+You can update pixels directly into the sprites just by clicking the pixels in the grid, the color used will be the one selected in the palette window. You can select a color by clicking with the left mouse button in any color.
+
+### Swap palette colors
+
+You can swap colors in the palette by simply selecting one with the left mouse button, and selecting the target one with the right mouse button. This will swap the colors indexes but will also update the sprites (and tiles) so the color that is seen does not change.
+
 ## Creating Tiles
 
 Second big functionality of the tool is the ability to create tiles from an image, this is specially useful if you want to create your image in any editor, and then let the tool "extract" the tiles out of this image.
