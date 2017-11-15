@@ -1,0 +1,42 @@
+# **Welcome to the retrotool wiki!**
+
+You'll find here some documentation on what you can do with the tool and, of course, how to do it.
+
+## Creating Sprites
+_With this functionality you can create sprites from any graphic file. The idea is not for the tool to become a full fledged sprite editor, but rather let you use any graphics tool you are used to and the help you transform these images into usable sprites for your system of choice._
+### Getting Started
+
+Create your image in any tool of your preference and with (almost) any format you prefer to use, just remember that pixels are usually of a certain geometry (16x16 pixels, 8x8 Pixels, etc...) so try to keep your sprites into imaginary boxes of these sizes.
+
+Go to the RetroTool and simply open the image you would like to use vie the File/Open Image menu.
+
+This will insert your image into the main screen of the tool:
+
+__INSERTIMAGE __
+
+You can zoom in and zoom out of the image via the slider you see on the bottom of the tool's main screen.
+
+Once you're satisfied with the loaded image, you must select the "transparent color", this means the color of the image that will be treated as "transparent" or as a "0 bit" when creating the sprites. As such, it is preferable to use a color that is not in the final palette to be this "transparent" color.
+
+Once you have selected your transparent color, select the "Tools/Sprite Viewer-Editor" menu/option, this will create two new windows:
+
+__INSERTIMAGE__
+
+One screen is the result of converting the image into sprites, the second screen is the palette resulting from the image.
+
+_Concerning the palette:_
+_The palette will be based on the palette of the "output system", and it will be limited to what the system can do, for example for MSX1, you will be limited to the standard colors and the tool will try to match your image's colors with this standard palette as much as possible, taking into account the target screen mode. With MSX2 and later, the palette will be limited to the number of colors of your target screen mode, and if possible, the tool will first try to match with the standard palette, keep track of the used colors, and then remove the unused colors and update them with the colors coming from the image you loaded._
+_Since the colors will most of the times be transformed from 8bits (255 max integer) to 4 bits (15 max integer), you might notice a loss or difference in the final colors_
+_Eventually, when more target screens are added the conversion will be maybe better, maybe no_
+
+Back to the sprites: Once the sprites have been loaded, you can move them around with the cursor keys in order to place them perfectly on the grid.
+
+
+
+
+
+
+
+
+## Creating Tiles
+
