@@ -56,6 +56,7 @@ Then select the Tools/Tile Viewer - Editor option and the tool will start creati
 For the moment you can change the desired tile size in the parameters 
 
 `tilexsize = 8 # default sprite width`
+
 `tileysize = 8 #default sprite height`
 
 of the config.py file. It is not yet possible to change this if you run the executable file, but it will come.
@@ -92,8 +93,26 @@ In a similar way as the sprites, the labels will contain (depending on the targe
 Once you have loaded a screen, you will be able to export it to a MSX screen format, for the moment only .SC5 (screen 5) is supported. Simply select the File/Export to MSX option and enter an output filename, this will save the file, and if you run the tool from the command line, you will see a small BASIC program that will let you test the screen directly on a MSX (or emulator):
 
 `10 SCREEN 5:COLOR 15,0,0`
+
 `20 DATA 0,0,0,1,4,1,5,5,5,7,3,3,2,2,7,6,6,1,5,1,1,2,6,7`
+
 `30 DATA 1,1,7,7,4,3,6,6,2,6,6,4,1,5,2,5,3,5,6,6,6,7,7,7`
+
 `40 FOR C=0 TO 15:READ R,G,B:COLOR=(C,R,G,B):NEXT`
+
 `50 BLOAD "SCREEN.SC5",S`
+
 `60 GOTO 60`
+
+## WORK IN PROGRESS
+
+The Retrotool is constantly being updated with bug-fixes and new features, so do not be surprised if something doesn't work anymore, disappears or suddenly reappears. DO not hesitate to report any issues you find here.
+
+Also, if you have any suggestions please do not hesitate to send them to me, they are all welcome!
+
+
+## THANKS
+
+Thanks to everyone that helped with testing and with new features requests, specially to [JOS (@TessMSX)](https://twitter.com/TessMSX) for following the tool from the beginning.
+
+Stay tuned for more new stuff!
